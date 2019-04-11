@@ -3,7 +3,7 @@
 | Component               | Type   | Function                      | Buy | Links | Commentaries                                |
 |--------------------------|--------|-------------------------------|-----|-------|---------------------------------------------|
 | TPL5110                  | Other  | Low Power Timer Breakout|[Adafruit](https://www.adafruit.com/product/3435)     |       |                                             |
-| DHT22/DHT11              | Sensor | Temperature & humidity sensor |  |[Adafruit's DHT page](https://learn.adafruit.com/dht)| It can be buyed already integrated in a PCB |
-| Solar LiPo Chargeer V1.0 | Energy  | Solar charger                 |     |       |                                             |
+| DHT22/DHT11              | Sensor | Temperature & humidity sensor |  |[Adafruit's DHT page](https://learn.adafruit.com/dht)| It can be bought already integrated in a PCB |
+| Solar LiPo Charger V1.0 | Energy  | Solar charger                 |     |       |                                             |
 | Adafruit PowerBoost 500 + Charger | Energy | LiPo charger                 | [BricoGeek](https://tienda.bricogeek.com/convertidores-de-voltaje/677-cargador-lipo-powerboost-500.html) |[Adafruit's Product Overview](https://learn.adafruit.com/adafruit-powerboost-500-plus-charger)|                                             |
 
