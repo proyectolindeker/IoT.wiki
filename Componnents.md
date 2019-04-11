@@ -1,7 +1,7 @@
 # Usefull componnents list
 
-| Componnect               | Type                          | Shop   | Links          | Commentaries                                |
-|--------------------------|-------------------------------|--------|----------------|---------------------------------------------|
-| TPL5110                  | Low consumption timer         |        | ProgramarFacil |                                             |
-| DHT22/DHT11              | Temperature & humidity sensor |        | ProgramarFacil | It can be buyed already integrated in a PCB |
-| Solar LiPo Chargeer V1.0 | Solar charger                 |        |                |                                             |
+| Componnent               | Type   | Function                      | Buy | Links | Commentaries                                |
+|--------------------------|--------|-------------------------------|-----|-------|---------------------------------------------|
+| TPL5110                  | Other  | Low consumption timer         |     |       |                                             |
+| DHT22/DHT11              | Sensor | Temperature & humidity sensor |     |       | It can be buyed already integrated in a PCB |
+| Solar LiPo Chargeer V1.0 | Other  | Solar charger                 |     |       |                                             |
