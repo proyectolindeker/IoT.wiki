@@ -6,4 +6,5 @@
 | DHT22/DHT11              | Sensor | Temperature & humidity sensor |  |[Adafruit's DHT page](https://learn.adafruit.com/dht)| It can be bought already integrated in a PCB |
 | Solar LiPo Charger V1.0 | Energy  | Solar charger                 |     |       |                                             |
 | Adafruit PowerBoost 500 + Charger | Energy | LiPo charger                 | [BricoGeek](https://tienda.bricogeek.com/convertidores-de-voltaje/677-cargador-lipo-powerboost-500.html) |[Adafruit's Product Overview](https://learn.adafruit.com/adafruit-powerboost-500-plus-charger)|                                             |
+| MQx | Sensor | MQ Gas Sensors | | [Arduino.cc](https://playground.arduino.cc/Main/MQGasSensors/) | |
 
