@@ -1,9 +1,23 @@
 My tested Microcontrollers & Boards.
-# Microcontrollers
-* ATtiny85
-# Boards
-| Type | Board | Version | Microcontroller |
-|---------|------------------|---------|-----------------|
-| Arduino | Arduino Nano | v3 | ATmega328 |
-| Arduino | Arduino Uno | rev3 | ATmega328P |
-| Other | DigiSpark HW-018 | rev3 | ATtiny85 |
+## Microcontrollers
+| Microcontroller | Company | Bits |
+|------------------|---------|----|
+| ATtiny85 | Atmel | 8 |
+| ATmega328 | Atmel | 8 |
+| ESP8266 | Espressif | 32 |
+| ESP32 | Espressif | 32 |
+## Boards
+### Arduino
+| Board | Version | Microcontroller |
+|------------------|---------|-----------------|
+| Arduino Nano | v3 | ATmega328 |
+| Arduino Uno | rev3 | ATmega328P |
+### ESP8266/ESP32
+| Board | Version | Microcontroller | Commentaries |
+|------------------|---------|-----------------|---|
+| ESP-01 | | ESP8266 | Avoid but as a wifi module for Arduino |
+| ESP-12E NodeMCU | v3 | ESP8266 | |
+### Other
+| Board | Version | Microcontroller |
+|------------------|---------|-----------------|
+| DigiSpark HW-018 | rev3 | ATtiny85 |
