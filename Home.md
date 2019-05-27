@@ -1,6 +1,7 @@
 Welcome to the IoT wiki!
 
-By now, I will be updating the list of [components](https://github.com/proyectolindeker/IoT/wiki/Components) I'm using in my projects.
+Find all my notes about IoT in this wiki.
+I will be updating it with info from the web and my own findings during my project deployment.
 
 Regards,  
 ProyectoLindeKer.
