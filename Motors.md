@@ -1,3 +1,12 @@
+## Types of motors
+### DC motors
+Types: brushed & brushless.
+### Stepper motors
+It's a brushless DC electric motor that divides a full rotation into a number of equal steps.  
+Needs a drive to work (an extra piece of hardware)  
+Types: unipolar & bipolar.
+### Servo motors
+A dedicated controller module is required.
 ## Usefull components list
 
 | Component | Function | Buy | Links | Commentaries |
