@@ -17,6 +17,7 @@ My tested Microcontrollers & Boards.
 |------------------|---------|-----------------|---|
 | ESP-01 | | ESP8266 | Avoid but as a wifi module for Arduino |
 | ESP-12E NodeMCU | v3 | ESP8266 | |
+| WeMos D1 Mini | | ESP-8266EX | |
 ### Other
 | Board | Version | Microcontroller |
 |------------------|---------|-----------------|
