@@ -6,3 +6,4 @@
 | DS18B20 | Temperature sensor | | | Waterproof |
 | MQx | MQ Gas Sensors |  | [Arduino.cc](https://playground.arduino.cc/Main/MQGasSensors/) |  |
 | SCT-013 | Current transformer | | | Non-invasive |
+| HC-SR04 | Ultrasonic sensor | | [DataSheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) | |
